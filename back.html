@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Back Exercises</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #008080;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        nav button {
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        /* Card Grid */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 15px;
+        }
+
+        /* Card Style */
+        .card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            background: white;
+            color: white;
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Level Badge */
+        .level {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        /* Exercise Name */
+        .card-title {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="exercises.html"><button >←</button></a>
+        Back
+    </nav>
+
+    <!-- Cards -->
+    <div class="card-container">
+        <div class="card">
+            <img src="images/b1.webp" alt="Bench Press">
+            <div class="level">Beginner</div>
+            <div class="card-title">Lat Pulldown (Wide Grip)</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b2.jpg" alt="Close Grip Bench Press">
+            <div class="level">Intermediate</div>
+            <div class="card-title">Chin-Ups / Pull-Ups</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b3.jpg" alt="Incline Press">
+            <div class="level">Intermediate</div>
+            <div class="card-title">T-Bar Row</div>
+        </div>
+        <div class="card">
+            <img src="images/b4.jpg" alt="Bench Press">
+            <div class="level">Intermediate</div>
+            <div class="card-title">Bent-Over Barbell Row</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b5.jpg" alt="Close Grip Bench Press">
+            <div class="level">Beginner</div>
+            <div class="card-title">Seated Cable Row</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b6.jpg" alt="Incline Press">
+            <div class="level">Beginner</div>
+            <div class="card-title">Dumbbell Row (One Arm)</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b7.jpg" alt="Close Grip Bench Press">
+            <div class="level">Advanced</div>
+            <div class="card-title">Deadlifts</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b8.jpg" alt="Incline Press">
+            <div class="level">Advanced</div>
+            <div class="card-title">Pendlay Rows</div>
+        </div>
+        <div class="card">
+            <img src="images/b9.webp" alt="Bench Press">
+            <div class="level">Advanced</div>
+            <div class="card-title">Meadows Rows</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b10.jpg" alt="Close Grip Bench Press">
+            <div class="level">Intermediate</div>
+            <div class="card-title">Close Grip Lat Pulldown</div>
+        </div>
+
+        <div class="card">
+            <img src="images/b11.jpg" alt="Incline Press">
+            <div class="level">Advanced</div>
+            <div class="card-title">Weighted Pull-Ups</div>
+        </div>
+        <div class="card">
+            <img src="images/b12.jpeg" alt="Incline Press">
+            <div class="level">Intermediate</div>
+            <div class="card-title">Face Pulls (Cable or Bands)</div>
+        </div>
+        <div class="card">
+            <img src="images/b13.jpg" alt="Incline Press">
+            <div class="level">Advanced</div>
+            <div class="card-title">Rack Pulls</div>
+        </div>
+        <div class="card">
+            <img src="images/b14.webp" alt="Incline Press">
+            <div class="level">Beginner</div>
+            <div class="card-title">Inverted Rows (Bodyweight)</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

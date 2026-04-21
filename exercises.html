@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Guru</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #333;
+      color: white;
+    }
+
+    nav {
+      background-color: #008080;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+      text-transform: uppercase;
+    }
+
+    .logo {
+      background-color: aliceblue;
+      width: fit-content;
+      height: 35px;
+      color: #008080;
+      font-weight: 900;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 0 15px #bbb;
+    }
+
+    .navlist {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .links {
+      position: relative;
+      padding: 1rem;
+      margin: 0.2rem;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background: white;
+      margin: 4px 0;
+    }
+
+    @media (max-width: 600px) {
+      .navlist {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 60px;
+        /* slightly lower to avoid overlapping nav */
+        right: 20px;
+        padding: 10px;
+        border-radius: 5px;
+        z-index: 1000;
+        /* makes sure it's on top */
+      }
+
+      .navlist.show {
+        display: flex;
+        /* visible when toggled */
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+
+    .links::before,
+    .links::after {
+      content: "";
+      position: absolute;
+      height: 2px;
+      width: 0;
+      background-color: white;
+      bottom: 0;
+      transition: all 0.5s ease;
+    }
+
+    .links::before {
+      left: 50%;
+    }
+
+    .links::after {
+      right: 50%;
+    }
+
+    .links:hover::before,
+    .links:hover::after {
+      width: 50%;
+    }
+
+    .active {
+      border-bottom: 2px solid white;
+      font-weight: bold;
+    }
+
+    .container {
+      height: auto;
+      width: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-around;
+      padding: 1rem;
+    }
+
+    .container a{
+      text-decoration: none;
+    }
+
+    .box {
+      height: 250px;
+      width: 250px;
+      position: relative;
+      background-size: cover;
+      background-repeat: no-repeat;
+      overflow: hidden;
+      background-position: center;
+      border-radius: 15px;
+      box-shadow: 0 0 25px #777;
+      cursor: pointer;
+    }
+
+    .box p {
+      position: relative;
+      top: 11rem;
+      left: 0.8rem;
+      padding: 0.5rem 0.8rem;
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), transparent);
+      border-top: 3px solid #008080;
+      width: fit-content;
+      font-weight: bold;
+      color: white;
+    }
+
+    #box1 {
+      background-image: url(images/chest.avif);
+    }
+
+    #box2 {
+      background-image: url(images/back.webp);
+    }
+
+    #box3 {
+      background-image: url(images/biceps.jpg);
+    }
+
+    #box4 {
+      background-image: url(images/triceps.webp);
+    }
+
+    #box5 {
+      background-image: url(images/legs.jpg);
+    }
+
+    #box6 {
+      background-image: url(images/Forearm.jpg);
+    }
+
+    #box7 {
+      background-image: url(images/abs.jpg);
+    }
+
+    #box8 {
+      background-image: url(images/shoulders.jpg);
+    }
+
+    #box9 {
+      background-image: url(images/calfs.avif);
+    }
+
+    #box10 {
+      background-image: url(images/traps.jpg);
+    }
+
+    @media (min-width:320px) and (max-width: 480px) {
+      .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        padding: 1rem;
+      }
+
+      .box {
+        width: 100%;
+        height: 200px;
+      }
+
+      .box p {
+        top: 8rem;
+        font-size: 1rem;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">Gym Guru</div>
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="navlist" id="navlist">
+      <a class="active links">Exercises</a>
+      <a href="plans.html" class="links">Plans</a>
+      <a href="BiteBuddy.html" class="links">BiteBuddy</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <a href="chest.html"><div class="box" id="box1">
+      <p>Chest</p>
+    </div></a>
+
+    <a href="back.html"><div class="box" id="box2">
+      <p>Back</p>
+    </div></a>
+
+    <a href="bicep.html"><div class="box" id="box3">
+      <p>Biceps</p>
+    </div></a>
+
+    <a href="tricep.html"><div class="box" id="box4">
+      <p>Triceps</p>
+    </div></a>
+
+    <a href="legs.html"><div class="box" id="box5">
+      <p>Legs</p>
+    </div></a>
+
+    <a href="forearms.html"><div class="box" id="box6">
+      <p>Forearm</p>
+    </div></a>
+
+    <a href="abs.html"><div class="box" id="box7">
+      <p>Abs</p>
+    </div></a>
+
+    <a href="shoulder.html"><div class="box" id="box8">
+      <p>Shoulder</p>
+    </div></a>
+
+    <a href="calf.html"><div class="box" id="box9">
+      <p>Calf</p>
+    </div></a>
+
+    <a href="traps.html"><div class="box" id="box10">
+      <p>Traps</p>
+    </div></a>
+
+  </div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navlist = document.getElementById('navlist');
+
+    hamburger.addEventListener('click', () => {
+      navlist.classList.toggle('show');
+    });
+  </script>
+
+</body>
+
+</html>

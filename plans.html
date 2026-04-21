@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: monospace;
+            background-color: #333;
+        }
+
+        nav {
+            background-color: #008080;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            text-transform: uppercase;
+        }
+
+        .logo {
+            background-color: aliceblue;
+            width: fit-content;
+            height: 35px;
+            color: #008080;
+            font-weight: bold;
+            border-radius: 10px;
+            padding: 8px 10px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 0 15px #bbb;
+        }
+
+        .navlist {
+            display: flex;
+            gap: 1rem;
+        }
+
+        a {
+            position: relative;
+            padding: 1rem;
+            margin: 0.2rem;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger div {
+            width: 25px;
+            height: 3px;
+            background: white;
+            margin: 4px 0;
+        }
+
+        /* Responsive styles */
+        @media (max-width: 600px) {
+            .navlist {
+                display: none;
+                flex-direction: column;
+                background: #333;
+                position: absolute;
+                top: 50px;
+                right: 20px;
+                padding: 10px;
+                border-radius: 5px;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+        }
+
+        a::before,
+        a::after {
+            content: "";
+            position: absolute;
+            height: 2px;
+            width: 0;
+            background-color: white;
+            bottom: 0;
+            transition: all 0.5s ease;
+        }
+
+        a::before {
+            left: 50%;
+        }
+
+        a::after {
+            right: 50%;
+        }
+
+        a:hover::before,
+        a:hover::after {
+            width: 50%;
+        }
+
+        .active {
+            border-bottom: 2px solid white;
+            font-weight: bold;
+            transition: none;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .wplan {
+            height: 500px;
+            width: 400px;
+            background-color: black;
+            border-radius: 8px;
+            background-image: url(images/workout.avif);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            box-shadow: 0 0 25px #777;
+            position: relative;
+        }
+        
+        
+        .dplan {
+            position: relative;
+            height: 500px;
+            width: 400px;
+            background-color: black;
+            border-radius: 8px;
+            background-image: url(images/diet.jpeg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            box-shadow: 0 0 25px #777;
+        }
+
+        h2{
+            position: absolute;
+            color: aliceblue;
+            background-color: #008080;
+            padding: 4px 8px;
+            display: inline;
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Gym Guru</div>
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="navlist" id="navlist">
+            <a href="exercises.html">Exercises</a>
+            <a class="active">Plans</a>
+            <a href="BiteBuddy.html">BiteBuddy</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="wplan"><h2>Workout Plan</h2></div>
+        <div class="dplan"><h2>Diet Plan</h2></div>
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navlist = document.getElementById('navlist');
+
+        hamburger.addEventListener('click', () => {
+            navlist.style.display = navlist.style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+
+</body>
+
+</html>

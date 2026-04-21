@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      color: white;
+      background-color: black;
+    }
+
+    h1 {
+      background-color: #008080;
+      border-radius: 24px;
+      padding: 10px 20px;
+      /* display: flex;
+      align-items: center;
+      justify-content: center; */
+    }
+
+    .img {
+      position: relative;
+      width: 300px;
+      height: 500px;
+      background-image: url("images/welimg.jpg");
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+    }
+
+    /*  Dark overlay on image (for opacity effect) */
+    .img::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.4);
+      /* Like opacity: 0.6 */
+      z-index: 1;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      padding: 20px;
+      top: 23rem;
+    }
+
+    p {
+      font-weight: bold;
+      opacity: 0.8;
+      position: relative;
+      left: 0.5rem;
+    }
+
+    button {
+      color: white;
+      background-color: #008080;
+      padding: 12px 24px;
+      cursor: pointer;
+      border-radius: 1.5rem;
+      border: none;
+      position: relative;
+      left: 4.5rem;
+      transition: all 0.5s ease-in;
+    }
+
+    button:hover {
+      background-color: #035b5b;
+      box-shadow: 0 0 15px #02a1a1;
+    }
+
+    @media (min-width: 600px) {
+      div {
+        justify-content: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Welcome Back Champion!</h1>
+
+  <div class="img">
+    <div class="content">
+      <p>Stronger every day, never quit.</p>
+     <a href="exercises.html"><button>Start Now!</button></a>
+    </div>
+  </div>
+</body>
+
+</html>
